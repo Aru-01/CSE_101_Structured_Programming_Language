@@ -1,5 +1,4 @@
 // 2. Ekta array theke sobcheye boro (largest) ba choto (smallest) number khuje ber kora.
-// 1. N-ta number (ba 5/10 jon student-er marks) array-te input niye total sum ar average ber kora.
 
 #include <stdio.h>
 int main()
