@@ -12,3 +12,12 @@
 6. Reverse Print: Ekta array input niye sheta ulto (reverse order-e) print kora.
 
 7. Linear Search: User ekta number dibe, sheta array-te ache kina check kora.
+
+
+recursion: 
+
+1. Fibonacci Series (ba n-th Fibonacci number)
+2. Print 1 to N (othoba N to 1): Loop chara recursion diye number print kora.
+3. Sum of Digits: Ekta integer number-er sob digit-er jogfol ber kora (jemon 1234 → 10).
+4. Reverse a Number: Ekta number ulto kore print ba return kora (jemon 123 → 321)
+5. Power calculation (x^n)
