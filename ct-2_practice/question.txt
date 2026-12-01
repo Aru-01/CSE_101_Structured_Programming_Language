@@ -1,0 +1,14 @@
+1. N-ta number (ba 5/10 jon student-er marks) array-te input niye total sum ar average ber kora.
+
+2. Ekta array theke sobcheye boro (largest) ba choto (smallest) number khuje ber kora.
+
+3. Array-er moddhe koyta even ar koyta odd number ache count kore print kora.
+
+4. 10 jon student-er marks array-te niye; 
+ i. jara 60% ba tar beshi peyeche tader count kora (ba scholarship kotojon pabe ber kora).
+
+5. 5 jon employee-er basic salary array-te niye protteker house rent ber kora.
+
+6. Reverse Print: Ekta array input niye sheta ulto (reverse order-e) print kora.
+
+7. Linear Search: User ekta number dibe, sheta array-te ache kina check kora.
