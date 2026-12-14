@@ -1,0 +1,4 @@
+1. Reverse a String	
+2. Palindrome String	
+3. Count Vowels & Consonants	String-এ vowel, consonant, digit ও special character count করো।
+
