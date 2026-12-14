@@ -1,0 +1,4 @@
+1. array input and array sob element sum kora. 
+2. array input and array er max and min ber kora. 
+3. array input and ekta numbr input dibe user oita array te ache kina ck kora lagbe, jodi oi number array te thake tobe tar position print koro.
+4. array theke odd/even number print.
