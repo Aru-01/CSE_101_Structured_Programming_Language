@@ -1,0 +1,7 @@
+swap two numbers using pointers
+sum of two numbers using pointers.
+find the length of a string using pointers.
+print all elements of an array using pointers.
+reverse an array using pointers.
+copy one string to another using pointers.
+reverse a string using pointers.
